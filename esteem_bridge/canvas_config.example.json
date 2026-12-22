@@ -1,0 +1,7 @@
+{
+  "export_page_url": "https://canvas.imperial.ac.uk/epub_exports",
+  "vault_folder": "C:/Users/YOUR_NAME/Documents/Obsidian Vault/02. ICL",
+  "courses": ["Replace with the exact name of your first module"],
+  "headless": false,
+  "export_timeout_seconds": 360
+}
